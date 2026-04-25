@@ -1,0 +1,11 @@
+Human-Inspired Memory Decay for Optimizing Long-Term Memory Retrieval in Large Language Models: 
+A Statistical Evaluation
+
+Trae Morton, Zuriel Perez, Landon Haney, Indy Park
+{trae.morton; zuriel.perez; landon.haney; indy.park}@vanguard.edu
+Computer Science, Physical Science and Applied Math, 
+Vanguard, Costa Mesa, CA 92626
+
+Abstract
+Long-term memory systems for large language models (LLMs) are increasingly central to enabling persistent knowledge, self-improvement, and personalized reasoning. However, most existing architectures treat stored memories uniformly, without accounting for human cognitive patterns such as forgetting or decay. This study proposes that introducing human-inspired memory decay—a gradual, time-dependent reduction in retrieval weight—may improve retrieval accuracy, reduce memory clutter, and enhance retention efficiency. Drawing from cognitive psychology and recent advancements in LLM memory architectures, including Long Term Memory: The Foundation of AI Self-Evolution, Mnemosyne (2025), MemoryBank (2023), ILSTMA (2025), and Think-in-Memory (2023), we introduce a statistical framework for evaluating decay-based retrieval. Using synthetic long-term memory datasets modeled after conversation logs, we compare three retrieval models: (a) similarity-only baseline, (b) recency-weighted heuristic, and (c) exponential-decay retrieval. Statistical analyses demonstrate that moderate decay rates significantly improve retrieval accuracy (p < .01) and retention efficiency (p < .05), while excessive decay sharply degrades performance. Results support the hypothesis that strategic forgetting enables more adaptive remembering, providing evidence that human-like decay mechanisms can enhance LLM long-term memory systems.
+
